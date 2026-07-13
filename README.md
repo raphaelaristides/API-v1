@@ -151,16 +151,6 @@ Após a geração inicial, os códigos foram revisados, ajustados e integrados a
 
 ---
 
-## Próximos passos
-
-- Implementar testes negativos adicionais
-- Cobrir novos endpoints
-- Integrar execução em pipeline CI/CD
-- Gerar relatórios de execução
-- Adicionar cobertura para testes de contrato
-
----
-
 ## Autor
 
-Raphaela Aristides
+Raphael Aristides
